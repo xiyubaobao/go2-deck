@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="0.28" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.52" stop-color="#edf3f7"/>
+      <stop offset="1" stop-color="#c6d2dc"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dce7ed"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0.65">
+      <stop offset="0" stop-color="#f9fcfd"/>
+      <stop offset="0.45" stop-color="#dce7ee"/>
+      <stop offset="1" stop-color="#aebfcf"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#344c65"/>
+      <stop offset="1" stop-color="#14283e"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop offset="0" stop-color="#294763" stop-opacity="0.17"/>
+      <stop offset="0.7" stop-color="#294763" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#294763" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="163" cy="163" rx="120" ry="13" fill="url(#shadow)"/>
+
+  <!-- Far-side mechanisms. -->
+  <path d="M112 84 L133 115 L114 146" fill="none" stroke="#6f859b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M115 87 L133 115 L116 143" fill="none" stroke="#9cb0c0" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="133" cy="115" r="8" fill="#334d67"/>
+  <circle cx="133" cy="115" r="3.6" fill="#91a7b9"/>
+  <path d="M112 143 L119 146 L115 153 L100 153 Q96 151 100 148 Z" fill="#233b53"/>
+  <path d="M237 82 L262 112 L248 144" fill="none" stroke="#73899e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M240 85 L261 112 L250 140" fill="none" stroke="#adbdcb" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="262" cy="112" r="8" fill="#334d67"/>
+  <circle cx="262" cy="112" r="3.6" fill="#91a7b9"/>
+  <path d="M245 140 L254 144 L252 152 L237 152 Q233 150 237 147 Z" fill="#233b53"/>
+
+  <!-- The shell is a shallow, rounded volume, with a visible top plane. -->
+  <path d="M88 48 L230 42 Q249 41 263 53 L274 65 L267 86 L245 101 L88 102 Q72 100 69 84 L69 65 Q71 54 88 48Z" fill="#aebfce"/>
+  <path d="M86 49 L228 43 Q249 42 261 54 L269 65 L248 77 L74 73 L72 63 Q75 54 86 49Z" fill="url(#top)" stroke="#cad7e1" stroke-width="1"/>
+  <path d="M75 66 Q76 58 91 58 L237 57 Q251 57 256 69 L256 87 Q252 97 240 100 L89 101 Q75 99 73 86Z" fill="url(#shell)" stroke="#b3c4d2" stroke-width="1.2"/>
+  <path d="M82 88 Q106 92 141 91 L237 90 L251 84 L251 93 Q246 101 235 104 L97 104 Q85 103 82 98Z" fill="url(#dark)"/>
+  <path d="M94 57 L112 48 L227 47 L244 56 L235 63 L116 65Z" fill="#263f58"/>
+  <path d="M115 51 L222 50 L233 55 L224 59 L112 60Z" fill="#354f69"/>
+  <path d="M122 52 L210 51" fill="none" stroke="#627b91" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M90 69 L226 68" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <path d="M136 75 L195 74" fill="none" stroke="#aabccc" stroke-width="1"/>
+  <path d="M142 81 L178 81" fill="none" stroke="#c3d0dc" stroke-width="1"/>
+  <rect x="181" y="79" width="22" height="3" rx="1.5" fill="#36adab"/>
+  <path d="M150 93 L194 93" fill="none" stroke="#738a9f" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Front sensor assembly and the small upper ranging unit. -->
+  <path d="M251 60 L269 65 L271 84 L255 93 L250 85Z" fill="#192e45"/>
+  <path d="M255 63 L266 67 L268 80 L256 86Z" fill="#304b65"/>
+  <circle cx="261" cy="73" r="5.2" fill="#102337"/>
+  <circle cx="261.3" cy="72.6" r="2.8" fill="#4b8491"/>
+  <circle cx="262.2" cy="71.7" r="1" fill="#b7eeec"/>
+  <path d="M258 84 L265 81" stroke="#46bdb3" stroke-width="2" stroke-linecap="round"/>
+  <path d="M227 45 L227 38 Q231 33 242 35 L249 39 L248 48Z" fill="#213a52"/>
+  <path d="M228 38 Q234 34 242 37 L248 40 L241 43 L228 42Z" fill="#526d83"/>
+  <path d="M230 43 L245 45" stroke="#56bcb5" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Near rear leg: exposed hip, alloy link, protected knee, and sprung ankle. -->
+  <path d="M99 92 L75 119 L89 151" fill="none" stroke="#1d344c" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M94 95 L75 118 L86 141 L93 138 L85 119 L105 98Z" fill="url(#metal)" stroke="#a9bdcd" stroke-width="0.8"/>
+  <path d="M78 125 L86 144" fill="none" stroke="#658096" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="100" cy="90" r="17" fill="#bccdd9" stroke="#f8fcfe" stroke-width="2"/>
+  <circle cx="100" cy="90" r="12.6" fill="url(#dark)"/>
+  <circle cx="100" cy="90" r="7.8" fill="#d6e3ec"/>
+  <circle cx="100" cy="90" r="3.5" fill="#6c869c"/>
+  <path d="M94 81 A10.7 10.7 0 0 1 108 84" fill="none" stroke="#f8fdff" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="75" cy="119" r="8.4" fill="#203b54"/>
+  <circle cx="75" cy="119" r="4.3" fill="#8fa7ba"/>
+  <circle cx="75" cy="119" r="1.8" fill="#d6e4ee"/>
+  <path d="M86 143 L91 151 L88 158" fill="none" stroke="#314b63" stroke-width="7" stroke-linecap="round"/>
+  <path d="M87 155 Q92 155 97 159 L98 164 L77 164 Q73 162 77 159Z" fill="#183048"/>
+  <path d="M78 161 L94 161" stroke="#4a647a" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Near front leg. -->
+  <path d="M220 91 L240 120 L221 152" fill="none" stroke="#1d344c" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M216 96 L231 119 L217 144 L224 148 L241 120 L227 95Z" fill="url(#metal)" stroke="#a9bdcd" stroke-width="0.8"/>
+  <path d="M232 127 L223 143" fill="none" stroke="#6a849a" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="220" cy="90" r="17" fill="#bdceda" stroke="#f8fcfe" stroke-width="2"/>
+  <circle cx="220" cy="90" r="12.6" fill="url(#dark)"/>
+  <circle cx="220" cy="90" r="7.8" fill="#d6e3ec"/>
+  <circle cx="220" cy="90" r="3.5" fill="#6c869c"/>
+  <path d="M214 81 A10.7 10.7 0 0 1 228 84" fill="none" stroke="#f8fdff" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="240" cy="120" r="8.4" fill="#203b54"/>
+  <circle cx="240" cy="120" r="4.3" fill="#8fa7ba"/>
+  <circle cx="240" cy="120" r="1.8" fill="#d6e4ee"/>
+  <path d="M221 148 L217 156" stroke="#314b63" stroke-width="7" stroke-linecap="round"/>
+  <path d="M215 154 Q222 155 225 160 L224 164 L204 164 Q200 162 205 159Z" fill="#183048"/>
+  <path d="M205 161 L221 161" stroke="#4a647a" stroke-width="1.4" stroke-linecap="round"/>
+
+  <circle cx="126" cy="73" r="1.6" fill="#8aa2b6"/>
+  <circle cx="199" cy="71" r="1.6" fill="#8aa2b6"/>
+  <path d="M78 74 L78 81" stroke="#73bfb8" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
